@@ -1,0 +1,57 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+body {
+  width: 100%;
+  background: url(./pexels-cup-of-couple-7301835.jpg) no-repeat;
+  background-size: cover;
+}
+.header-container {
+  display: flex;
+  justify-content: space-evenly;
+  align-content: center;
+  font-family: poppins;
+  padding: 10px 0px 10px 0px;
+  align-items: center;
+}
+
+.header-container .logo img {
+  width: 60px;
+  border-radius: 100%;
+}
+.header-container li {
+  text-decoration: none;
+  list-style: none;
+}
+
+.header-container a {
+  text-transform: uppercase;
+  font-weight: 600;
+  color: black;
+}
+
+.header-container a {
+  text-decoration: none;
+}
+
+.header-container nav {
+  display: flex;
+  gap: 2rem;
+}
+
+/* hover effect to nav menu  */
+.nav-content nav li {
+  transition: transform 0.3s ease;
+}
+.nav-content nav li:hover {
+  transform: scale(1.2);
+}
+
+/* end hover effect  */
+
+.header-container .login-signup {
+  display: flex;
+  justify-content: space-between;
+  gap: 50px;
+}
