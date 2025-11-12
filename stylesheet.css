@@ -99,6 +99,8 @@ body {
     align-items: center;
     right: 0;
     top: 0;
+    transform: translateX(100%);
+    transition: all 0.5s ease;
   }
   .header-container .login-signup {
     display: none;
@@ -122,5 +124,19 @@ body {
 
   .hamburger-icon.open .bottom {
     transform: translateY(-6px) rotate(-45deg); /* Move up by half the gap + half line height, then rotate */
+  }
+
+  .nav-content.showmenu nav {
+    position: fixed;
+    display: flex;
+    flex-direction: column;
+    background-color: rgba(0, 0, 0, 0.151);
+    height: 100vh;
+    justify-content: center;
+    width: 60%;
+    align-items: center;
+    right: 0;
+    top: 0;
+    transform: translateX(0%);
   }
 }
