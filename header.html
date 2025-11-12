@@ -18,14 +18,14 @@
 
       <!-- Hamburger menu icon  -->
 
-      <div class="hamburger-icon">
+      <div class="hamburger-icon" id="hmbmenu">
         <div class="top"></div>
         <div class="middle"></div>
         <div class="bottom"></div>
       </div>
 
       <!-- nav menu content  -->
-      <div class="nav-content">
+      <div class="nav-content" id="menu-icon">
         <nav>
           <li><a href="#">Home</a></li>
           <li><a href="#">About us</a></li>
@@ -45,4 +45,17 @@
       <!-- End login sign up button div -->
     </div>
   </body>
+
+  <script>
+    var menuIcon = document.getElementById("hmbmenu");
+    var showMenu = document.getElementById("menu-icon");
+
+    menuIcon.addEventListener("click", function (e) {
+      menuIcon.classList.toggle("open");
+    });
+
+    menuIcon.addEventListener("click", function (e) {
+      showMenu.classList.toggle("showmenu");
+    });
+  </script>
 </html>
