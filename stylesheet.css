@@ -69,3 +69,58 @@ body {
   border-radius: 100px;
   background-color: green;
 }
+/****** Mobile responsive style *******/
+
+@media (max-width: 768px) {
+  .header-container {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    padding: 10px 10px 10px 10px;
+  }
+
+  .top,
+  .middle,
+  .bottom {
+    width: 25px;
+    background-color: rgb(255, 255, 255);
+    height: 4px;
+    border-radius: 10px;
+  }
+
+  .nav-content nav {
+    position: fixed;
+    display: flex;
+    flex-direction: column;
+    background-color: rgba(0, 0, 0, 0.151);
+    height: 100vh;
+    justify-content: center;
+    width: 60%;
+    align-items: center;
+    right: 0;
+    top: 0;
+  }
+  .header-container .login-signup {
+    display: none;
+  }
+  .hamburger-icon {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    z-index: 1;
+    position: relative;
+    left: 120px;
+  }
+  /*  hamburger-icon change to close icon  */
+  .hamburger-icon.open .top {
+    transform: translateY(10px) rotate(45deg); /* Move down by half the gap + half line height, then rotate */
+  }
+
+  .hamburger-icon.open .middle {
+    opacity: 0; /* Hide the middle bar */
+  }
+
+  .hamburger-icon.open .bottom {
+    transform: translateY(-6px) rotate(-45deg); /* Move up by half the gap + half line height, then rotate */
+  }
+}
