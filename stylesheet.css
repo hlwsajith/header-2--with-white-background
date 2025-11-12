@@ -14,6 +14,10 @@ body {
   font-family: poppins;
   padding: 10px 0px 10px 0px;
   align-items: center;
+  background-color: rgba(255, 255, 255, 0.151);
+  backdrop-filter: blur(2px);
+  border-bottom: 1px solid white;
+  flex-wrap: wrap;
 }
 
 .header-container .logo img {
@@ -45,7 +49,7 @@ body {
   transition: transform 0.3s ease;
 }
 .nav-content nav li:hover {
-  transform: scale(1.2);
+  transform: scale(1.1);
 }
 
 /* end hover effect  */
@@ -54,4 +58,14 @@ body {
   display: flex;
   justify-content: space-between;
   gap: 50px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.login-signup #signup-btn a {
+  color: white;
+}
+.login-signup #signup-btn {
+  padding: 10px 30px 10px 30px;
+  border-radius: 100px;
+  background-color: green;
 }
