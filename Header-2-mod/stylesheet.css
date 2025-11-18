@@ -92,7 +92,6 @@ body {
     position: fixed;
     display: flex;
     flex-direction: column;
-    background-color: rgba(0, 0, 0, 0.151);
     height: 100vh;
     justify-content: center;
     width: 60%;
@@ -130,13 +129,19 @@ body {
     position: fixed;
     display: flex;
     flex-direction: column;
-    background-color: rgba(0, 0, 0, 0.151);
+    background-color: rgba(0, 0, 0, 0.411);
     height: 100vh;
     justify-content: center;
-    width: 60%;
+    width: 70%;
     align-items: center;
     right: 0;
     top: 0;
     transform: translateX(0%);
+    color: white;
+  }
+  .nav-content.showmenu nav a {
+    color: white;
+    letter-spacing: 2px;
+    font-size: 14px;
   }
 }
