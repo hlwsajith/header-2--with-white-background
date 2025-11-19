@@ -69,6 +69,10 @@ body {
   border-radius: 100px;
   background-color: green;
 }
+
+.mobile-only-item {
+  display: none;
+}
 /****** Mobile responsive style *******/
 
 @media (max-width: 768px) {
@@ -87,6 +91,7 @@ body {
     background-color: rgb(255, 255, 255);
     height: 4px;
     border-radius: 10px;
+    transition: all 0.2s ease;
   }
 
   .nav-content nav {
@@ -144,5 +149,18 @@ body {
     color: white;
     letter-spacing: 2px;
     font-size: 14px;
+  }
+
+  /* Style mobile-only-item , Login and get Started button  */
+  .mobile-only-item {
+    display: block;
+  }
+  .mobile-only-item button {
+    padding: 15px 30px 15px 30px;
+    border-radius: 100px;
+    background-color: green;
+    outline: none;
+    border: none;
+    font-family: poppins;
   }
 }
