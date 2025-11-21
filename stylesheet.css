@@ -6,6 +6,7 @@ body {
   width: 100%;
   background: url(./pexels-cup-of-couple-7301835.jpg) no-repeat;
   background-size: cover;
+  background-attachment: fixed;
 }
 .header-container {
   display: flex;
